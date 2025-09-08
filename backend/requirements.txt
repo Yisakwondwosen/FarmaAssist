@@ -1,0 +1,7 @@
+Django
+djangorestframework
+requests
+django-cors-headers
+python-dotenv
+pandas
+scikit-learn
